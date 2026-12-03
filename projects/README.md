@@ -4,12 +4,17 @@ This folder includes various documents related to the [projects][cdf-projects] h
 
 - [CDEvents](cdevents)
 - [Jenkins](jenkins)
-- [JenkinsX](jenkinsx)
+- [JayeX](jayex)
 - [Ortelius](ortelius)
 - [Screwdriver](screwdriver)
-- [Shipwright](shipwright)
 - [Spinnaker](spinnaker)
-- [Tekton](tekton)
+- [CICD Cybersecurity Guide](CICD%20Cybersecurity%20Guide)
+
+The following project are not hosted by CDF any longer:
+
+- [Shipwright](_archived/shipwright)
+- [Tekton](_archived/tekton)
+
 
 ## Project Updates
 
