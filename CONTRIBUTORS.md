@@ -22,6 +22,5 @@ Jenkins | Oleg Nenashev | [@oleg-nenashev](https://github.com/oleg-nenashev)
 JayeX | Ankit D Mohapatra  | [@ankitm123](https://github.com/ankitm123)
 Ortelius | Steve Taylor | [@sbtaylor15](https://github.com/sbtaylor15)
 Pyrsia | Stephen Chin | [@steveonjava](https://github.com/steveonjava)
-Screwdriver | Vonny Jap | [@vonnyjap](https://github.com/vonnyjap)
 Spinnaker | Cameron Motevasselani | [@link108](https://github.com/link108)
 -- | -- | -- 
