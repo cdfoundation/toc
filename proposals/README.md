@@ -7,7 +7,7 @@ Please contribute your project proposal to this folder by adding your proposal v
 
 Project Incubating Approved:
 
- - [Screwdriver](screwdriver/screwdriver.md) - Approved for Incubating 12.17.2019 by TOC
+ - [Screwdriver](screwdriver/screwdriver.md) - Approved for Incubating 12.17.2019 by TOC. Moved to the Emeritus stage.
  - [Ortelius](ortelius/ortelius.md) - Approved for Incubating 08.12.2020 by TOC
  - [Shipwright](shipwright/shipwright.md) - Approved for Incubating 13.07.2021 by TOC
  
