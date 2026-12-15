@@ -6,11 +6,14 @@ This folder includes various documents related to the [projects][cdf-projects] h
 - [Jenkins](jenkins)
 - [JayeX](jayex)
 - [Ortelius](ortelius)
-- [Screwdriver](screwdriver)
 - [Spinnaker](spinnaker)
 - [CICD Cybersecurity Guide](CICD%20Cybersecurity%20Guide)
 
-The following project are not hosted by CDF any longer:
+The following projects are in the [Emeritus stage](../PROJECT_LIFECYCLE.md#emeritus-stage-archive):
+
+- [Screwdriver](screwdriver)
+
+The following projects are not hosted by CDF any longer:
 
 - [Shipwright](_archived/shipwright)
 - [Tekton](_archived/tekton)
